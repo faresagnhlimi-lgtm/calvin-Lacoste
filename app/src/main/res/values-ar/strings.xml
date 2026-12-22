@@ -1,0 +1,306 @@
+<resources>
+    <string name="app_name">Spotyme</string>
+    <string name="tagline">مشغل صوت محلي</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_tracks">المقاطع</string>
+    <string name="nav_player">المشغل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="phase_badge">المرحلة ٤ · جاهز للنشر</string>
+    <string name="home_continue_listening">أكمل الاستماع</string>
+    <string name="source_local_device">صوت محلي</string>
+    <string name="source_imported_file">ملف مستورد</string>
+
+    <!-- Home -->
+    <string name="home_greeting">أهلاً بك</string>
+    <string name="home_subtitle">%1$d أغنية • %2$d مفضلة • %3$d قائمة</string>
+    <string name="home_section_recently_played">المشغّل مؤخراً</string>
+    <string name="home_section_most_played">الأكثر تشغيلاً</string>
+    <string name="home_section_quick_access">وصول سريع</string>
+    <string name="home_section_recent_albums">ألبومات الجهاز</string>
+    <string name="home_see_all">عرض الكل</string>
+    <string name="plays_count">%1$d تشغيل</string>
+    <string name="stat_songs">أغنية</string>
+    <string name="stat_favorites">مفضلة</string>
+    <string name="stat_playlists">قائمة</string>
+    <string name="collection_favorites">المفضلة</string>
+    <string name="collection_recently_played">المشغّل مؤخراً</string>
+    <string name="collection_most_played">الأكثر تشغيلاً</string>
+    <string name="collection_songs_count">%1$d مقطع</string>
+    <string name="collection_albums_count">%1$d ألبوم</string>
+    <string name="collection_empty_favorites">اضغط على أيقونة القلب في أي مقطع لحفظه في المفضلة.</string>
+    <string name="collection_empty_history">المقاطع التي تشغّلها ستظهر هنا تلقائياً.</string>
+    <string name="collection_empty_playlist">هذه القائمة فارغة. استخدم خيارات أي مقطع لإضافته هنا.</string>
+
+    <!-- Search -->
+    <string name="search_title">البحث</string>
+    <string name="search_placeholder">أغاني، فنانون، ألبومات، قوائم…</string>
+    <string name="search_filter_all">الكل</string>
+    <string name="search_filter_songs">الأغاني</string>
+    <string name="search_filter_artists">الفنانون</string>
+    <string name="search_filter_albums">الألبومات</string>
+    <string name="search_filter_playlists">القوائم</string>
+    <string name="search_empty_prompt_title">ابحث في موسيقاك فوراً</string>
+    <string name="search_empty_prompt_body">ابحث بالعنوان أو الفنان أو الألبوم أو المجلد أو اسم قائمة التشغيل.</string>
+    <string name="search_no_results_title">لا توجد نتائج مطابقة</string>
+    <string name="search_no_results_body">جرّب كلمة أخرى أو غيّر فلتر البحث.</string>
+    <string name="cd_clear_search">مسح البحث</string>
+
+    <!-- Library -->
+    <string name="library_title">المكتبة</string>
+    <string name="library_tab_songs">الأغاني</string>
+    <string name="library_tab_artists">الفنانون</string>
+    <string name="library_tab_albums">الألبومات</string>
+    <string name="library_tab_folders">المجلدات</string>
+    <string name="library_tab_playlists">القوائم</string>
+    <string name="library_empty_playlists_title">لا توجد قوائم تشغيل بعد</string>
+    <string name="library_empty_playlists_body">أنشئ أول قائمة تشغيل لتنظيم مقاطعك المحلية حسب المزاج أو التمرين.</string>
+
+    <!-- Playlists & Track Actions -->
+    <string name="action_new_playlist">قائمة جديدة</string>
+    <string name="action_create">إنشاء</string>
+    <string name="action_rename">إعادة تسمية</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_add_to_playlist">إضافة إلى قائمة</string>
+    <string name="action_remove_from_playlist">إزالة من القائمة</string>
+    <string name="playlist_name_hint">اسم قائمة التشغيل</string>
+    <string name="dialog_create_playlist_title">إنشاء قائمة تشغيل</string>
+    <string name="dialog_rename_playlist_title">تغيير اسم القائمة</string>
+    <string name="dialog_delete_playlist_title">حذف قائمة التشغيل؟</string>
+    <string name="dialog_delete_playlist_body">سيتم حذف القائمة \"%1$s\" ولن تتأثر الملفات الصوتية على جهازك.</string>
+    <string name="toast_playlist_created">تم إنشاء \"%1$s\"</string>
+    <string name="toast_playlist_deleted">تم حذف القائمة</string>
+    <string name="toast_added_to_playlist">أُضيف إلى \"%1$s\"</string>
+    <string name="toast_already_in_playlist">موجود بالفعل في \"%1$s\"</string>
+    <string name="toast_added_favorite">أُضيف إلى المفضلة</string>
+    <string name="toast_removed_favorite">أُزيل من المفضلة</string>
+    <string name="cd_track_options">خيارات المقطع</string>
+    <string name="cd_playlist_options">خيارات القائمة</string>
+    <string name="cd_toggle_favorite">تبديل المفضلة</string>
+    <string name="cd_create_playlist">إنشاء قائمة تشغيل</string>
+
+    <!-- Tracks / Empty -->
+    <string name="tracks_header_title">مقاطعك الصوتية</string>
+    <string name="tracks_header_subtitle">%1$d مقطع محلي جاهز</string>
+    <string name="tracks_empty_title">جاهز للاستماع</string>
+    <string name="tracks_empty_subtitle">اسمح بالوصول للصوتيات لمسح الجهاز، أو اختر الملفات الصوتية مباشرة بدون صلاحيات واسعة.</string>
+    <string name="tracks_empty_granted_title">لم يتم العثور على ملفات صوتية</string>
+    <string name="tracks_empty_granted_subtitle">انقل ملفات MP3 أو M4A أو FLAC أو WAV إلى جهازك وأعد المسح، أو اختر الملفات مباشرة.</string>
+    <string name="action_grant_permission">السماح بالوصول للصوت</string>
+    <string name="action_open_settings">فتح إعدادات التطبيق</string>
+    <string name="action_pick_files">اختيار ملفات صوتية</string>
+    <string name="action_rescan">إعادة المسح</string>
+    <string name="action_play_all">تشغيل الكل</string>
+    <string name="action_shuffle_all">خلط</string>
+    <string name="action_clear_queue">مسح</string>
+    <string name="action_add_more_files">إضافة ملفات</string>
+    <string name="permission_denied_banner">صلاحية الصوت غير مفعّلة. يمكنك اختيار الملفات مباشرة في أي وقت.</string>
+    <string name="unknown_artist">فنان غير معروف</string>
+    <string name="unknown_album">ألبوم غير معروف</string>
+    <string name="added_files_count">تمت إضافة %1$d ملف صوتي</string>
+    <string name="error_no_playable_files">تعذرت قراءة الملف الصوتي المحدد.</string>
+    <string name="playback_error">خطأ في التشغيل: %1$s</string>
+
+    <!-- Player & Controls -->
+    <string name="now_playing">قيد التشغيل الآن</string>
+    <string name="nothing_playing">لا يوجد مقطع قيد التشغيل</string>
+    <string name="tap_to_pick_track">اختر مقطعاً لبدء الاستماع</string>
+    <string name="cd_play">تشغيل</string>
+    <string name="cd_pause">إيقاف مؤقت</string>
+    <string name="cd_next">المقطع التالي</string>
+    <string name="cd_previous">المقطع السابق</string>
+    <string name="cd_shuffle">تبديل الخلط</string>
+    <string name="cd_repeat">تبديل التكرار</string>
+    <string name="cd_queue">قائمة الانتظار</string>
+    <string name="cd_equalizer">معادل الصوت</string>
+    <string name="cd_sleep_timer">مؤقت النوم</string>
+    <string name="cd_speed">سرعة التشغيل</string>
+    <string name="cd_album_art">غلاف الألبوم</string>
+    <string name="cd_collapse">تصغير المشغل</string>
+    <string name="cd_remove_from_queue">إزالة من قائمة الانتظار</string>
+    <string name="cd_move_up">تحريك للأعلى</string>
+    <string name="cd_move_down">تحريك للأسفل</string>
+    <string name="cd_favorite">المفضلة</string>
+    <string name="cd_rescan">إعادة مسح المكتبة</string>
+    <string name="cd_add_files">إضافة ملفات صوتية</string>
+    <string name="cd_clear_timer">إلغاء مؤقت النوم</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_logo">شعار Spotyme</string>
+
+    <string name="repeat_off">إيقاف</string>
+    <string name="repeat_all">الكل</string>
+    <string name="repeat_one">واحد</string>
+    <string name="speed_label">السرعة</string>
+    <string name="sleep_label">المؤقت</string>
+    <string name="eq_label">المعادل</string>
+    <string name="queue_label">الانتظار</string>
+
+    <!-- Queue Sheet -->
+    <string name="queue_title">التالي في القائمة</string>
+    <string name="queue_subtitle">%1$d مقطع في قائمة الانتظار</string>
+    <string name="queue_empty">قائمة الانتظار فارغة. اختر مقاطع لبدء التشغيل.</string>
+
+    <!-- Sleep Timer Sheet -->
+    <string name="sleep_timer_title">مؤقت النوم</string>
+    <string name="sleep_timer_off">إيقاف</string>
+    <string name="sleep_timer_minutes">%1$d دقيقة</string>
+    <string name="sleep_timer_end_of_track">عند نهاية المقطع الحالي</string>
+    <string name="sleep_timer_active">يتوقف خلال %1$s</string>
+    <string name="sleep_timer_active_eot">يتوقف بعد انتهاء المقطع الحالي</string>
+    <string name="sleep_timer_cancel">إلغاء المؤقت</string>
+
+    <!-- Equalizer Sheet -->
+    <string name="eq_title">معادل الصوت</string>
+    <string name="eq_enable">تفعيل المعادل</string>
+    <string name="eq_unavailable">ابدأ بتشغيل مقطع صوتي لربط معادل الصوت بالجهاز.</string>
+    <string name="eq_unsupported">لا يوفر هذا الجهاز نطاقات معادل صوت.</string>
+    <string name="eq_preset_custom">مخصص</string>
+    <string name="eq_bass_boost">تعزيز الجهير (Bass)</string>
+    <string name="eq_virtualizer">صوت محيطي</string>
+    <string name="eq_reset">إعادة ضبط</string>
+
+    <!-- Speed Sheet -->
+    <string name="speed_sheet_title">سرعة التشغيل</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_appearance">المظهر واللغة</string>
+    <string name="settings_theme_title">السمة</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_language_title">اللغة</string>
+    <string name="settings_lang_system">لغة النظام</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_ar">العربية</string>
+    <string name="settings_section_playback">محرك التشغيل</string>
+    <string name="settings_gapless_note">يعمل عبر Jetpack Media3 ExoPlayer و MediaSessionService</string>
+    <string name="settings_audio_focus">التركيز الصوتي التلقائي والإيقاف عند فصل السماعات مفعّل</string>
+    <string name="settings_notifications_title">التحكم من الإشعارات</string>
+    <string name="settings_notifications_enabled">مفعّل</string>
+    <string name="settings_notifications_disabled">اضغط للسماح بإشعارات التشغيل</string>
+    <string name="settings_section_storage">الوصول للصوتيات المحلية</string>
+    <string name="settings_permission_granted">تم منح صلاحية الصوتيات المحلية</string>
+    <string name="settings_permission_denied">لم يتم منح صلاحية الصوتيات المحلية</string>
+    <string name="settings_section_roadmap">خارطة المراحل</string>
+    <string name="settings_roadmap_title">اكتملت جميع المراحل الأربع</string>
+    <string name="settings_roadmap_body">محرك التشغيل Media3، المكتبة والبحث الفوري، التصميم والأنيميشن بدعم RTL/LTR، وبنية الاشتراك المميز عبر Google Play Billing كلها جاهزة.</string>
+    <string name="settings_about_title">حول التطبيق</string>
+    <string name="settings_about_version">الإصدار 2.0.0 · بنية محلية أولاً</string>
+    <string name="settings_project_owner_label">صاحب المشروع</string>
+    <string name="settings_project_owner_value">Fares</string>
+    <string name="settings_about_description">تطبيق Spotyme هو مشغل موسيقى محلي عصري يعمل عبر Jetpack Media3 و Room و Material 3 مع دعم كامل للعربية (RTL) والإنجليزية.</string>
+    <string name="settings_about_tap_hint">صاحب المشروع: Fares · اضغط لعرض التفاصيل</string>
+    <string name="action_close">إغلاق</string>
+
+    <!-- Premium & Monetization -->
+    <string name="premium_title">Spotyme المميز</string>
+    <string name="premium_subtitle">تطبيق Spotyme خالٍ من الإعلانات للجميع. اشترك لفتح الثيمات الحصرية والتحكم المتقدم بمعادل الصوت.</string>
+    <string name="premium_active_badge">الاشتراك المميز مفعّل</string>
+    <string name="premium_upgrade_cta">الترقية للاشتراك المميز</string>
+    <string name="premium_entry_free">ثيمات حصرية ومعادل صوت متقدم</string>
+    <string name="premium_entry_active">جميع المزايا المميزة مفعّلة</string>
+    <string name="premium_benefit_no_ads_title">دعم تطوير Spotyme</string>
+    <string name="premium_benefit_no_ads_body">بلا إعلانات إطلاقاً — اشتراكك يدعم التحديثات المستمرة ومزايا الصوت الجديدة.</string>
+    <string name="premium_benefit_themes_title">ثيمات إضافية حصرية</string>
+    <string name="premium_benefit_themes_body">وردي مخملي، عنبر شمسي، وسديم قرمزي بالإضافة إلى 4 ثيمات مجانية.</string>
+    <string name="premium_benefit_eq_title">معادل صوت متقدم</string>
+    <string name="premium_benefit_eq_body">فتح الصوت المحيطي وخيارات الضبط المتقدمة.</string>
+    <string name="premium_plan_monthly">شهري</string>
+    <string name="premium_plan_yearly">سنوي</string>
+    <string name="premium_plan_subscribe">اشتراك</string>
+    <string name="premium_restore_purchases">استعادة المشتريات</string>
+    <string name="premium_manage_subscription">إدارة الاشتراك في Google Play</string>
+    <string name="premium_store_connecting">جارٍ الاتصال بمتجر Google Play…</string>
+    <string name="premium_store_unavailable">خدمة فوترة Google Play غير متاحة على هذا الجهاز.</string>
+    <string name="premium_store_products_missing">الاشتراكات مربوطة فعلياً بـ Google Play Billing (المعرفات: spotyme_premium_monthly و spotyme_premium_yearly). فعّلها من لوحة Google Play Console لبدء الدفع الحقيقي.</string>
+    <string name="premium_locked_eq_note">ميزة الصوت المحيطي ضمن باقة Spotyme المميزة.</string>
+    <string name="premium_theme_locked_toast">قم بالترقية للاشتراك المميز لفتح هذه السمة.</string>
+
+    <!-- Theme Packs -->
+    <string name="theme_pack_title">باقة الألوان</string>
+    <string name="theme_pack_violet">البنفسجي الأصلي</string>
+    <string name="theme_pack_aurora">أورورا الليل</string>
+    <string name="theme_pack_sapphire">ياقوت المحيط</string>
+    <string name="theme_pack_coral">مرجان الغروب</string>
+    <string name="theme_pack_rose">وردي مخملي</string>
+    <string name="theme_pack_amber">عنبر شمسي</string>
+    <string name="theme_pack_crimson">سديم قرمزي</string>
+
+    <!-- Online Search & Previews -->
+    <string name="search_mode_device">على جهازي</string>
+    <string name="search_mode_online">عبر الإنترنت</string>
+    <string name="search_online_placeholder">ابحث عن أغنية أو فنان عبر الإنترنت…</string>
+    <string name="search_online_prompt_title">اكتشف الأغاني عبر الإنترنت</string>
+    <string name="search_online_prompt_body">اكتب اسم أغنية أو فنان للبحث عن أغانٍ كاملة المدة مع عرض الدقائق والكلمات المتزامنة عبر الإنترنت.</string>
+    <string name="search_online_loading">جارٍ البحث عبر الإنترنت…</string>
+    <string name="search_online_error_title">تعذّر الاتصال بخدمة البحث</string>
+    <string name="search_online_preview_badge">معاينة 30 ث</string>
+    <string name="search_online_full_badge">أغنية كاملة</string>
+    <string name="source_online_preview">معاينة عبر الإنترنت (30 ثانية)</string>
+    <string name="source_online_full">بث كامل عبر الإنترنت</string>
+    <string name="online_filter_full_only">أغانٍ كاملة فقط</string>
+    <string name="online_filter_include_previews">كل النتائج</string>
+    <string name="online_full_empty_title">لم يُعثر على نسخة كاملة مجانية</string>
+    <string name="online_full_empty_body">هذه الأغنية التجارية غير متوفرة كبث كامل مجاني بدون ترخيص. يمكنك اختيار «كل النتائج» لعرض مدتها الكاملة وكلماتها ومعاينة 30 ثانية.</string>
+    <string name="online_artists_section">الفنانون</string>
+    <string name="online_artist_tracks_count">%1$d أغنية كاملة</string>
+    <string name="online_artist_empty">لم يتم العثور على أغانٍ كاملة قابلة للبث لهذا الفنان.</string>
+    <string name="online_artist_offline_note">اتصل بالإنترنت لتحميل أغاني هذا الفنان الكاملة.</string>
+    <string name="action_show_all_results">عرض كل النتائج</string>
+    <string name="action_retry">إعادة المحاولة</string>
+
+    <!-- Lyrics -->
+    <string name="lyrics_label">الكلمات</string>
+    <string name="lyrics_title">كلمات الأغنية</string>
+    <string name="lyrics_loading">جارٍ جلب الكلمات…</string>
+    <string name="lyrics_refresh">تحديث الكلمات</string>
+    <string name="lyrics_manual_search">بحث يدوي</string>
+    <string name="lyrics_add_custom">إضافة / تعديل الكلمات</string>
+    <string name="lyrics_badge_synced">متزامنة</string>
+    <string name="lyrics_badge_plain">نصية</string>
+    <string name="lyrics_badge_local_lrc">ملف LRC محلي</string>
+    <string name="lyrics_badge_custom">مخصصة</string>
+    <string name="lyrics_badge_cached">محفوظة محلياً</string>
+    <string name="lyrics_tap_to_seek">اضغط على أي سطر للانتقال إليه</string>
+    <string name="lyrics_not_found_title">لم يتم العثور على الكلمات</string>
+    <string name="lyrics_not_found_body">جرّب البحث يدوياً باسم الأغنية والفنان الصحيحين، أو الصق الكلمات بنفسك (يدعم توقيت LRC).</string>
+    <string name="lyrics_error_title">تعذّر تحميل الكلمات</string>
+    <string name="lyrics_field_song_title">اسم الأغنية</string>
+    <string name="lyrics_field_artist">اسم الفنان</string>
+    <string name="lyrics_editor_hint">الصق الكلمات العادية أو بتنسيق LRC مثل [00:15.20] مرحباً. تُحفظ محلياً دون إنترنت.</string>
+    <string name="lyrics_saved_toast">تم حفظ الكلمات محلياً</string>
+    <string name="lyrics_sync_offset">التوقيت %1$s</string>
+    <string name="lyrics_sync_early">−0.5 ث</string>
+    <string name="lyrics_sync_late">+0.5 ث</string>
+    <string name="lyrics_sync_reset">إعادة ضبط</string>
+    <string name="lyrics_word_sync_badge">مزامنة بالجملة</string>
+    <string name="splash_tagline">الاختيار الأفضل</string>
+
+    <!-- Home Suggestions (Online & Limited Offline Cache) -->
+    <string name="home_suggested_songs">أغانٍ مقترحة</string>
+    <string name="home_suggested_albums">ألبومات مقترحة</string>
+    <string name="home_suggestions_online">مباشر</string>
+    <string name="home_suggestions_offline_limited">بلا إنترنت • محدود</string>
+    <string name="home_suggestions_offline_empty">اتصل بالإنترنت لتحميل مقترحات الأغاني والألبومات، وبعدها تبقى مجموعة محدودة متاحة دون اتصال.</string>
+    <string name="home_suggestions_refresh">تحديث المقترحات</string>
+    <string name="suggested_album_offline_note">اتصل بالإنترنت لتشغيل معاينات هذا الألبوم.</string>
+
+    <!-- Player Tab Enhancements & Floating Player -->
+    <string name="player_local_music_title">موسيقاي المحلية</string>
+    <string name="player_local_search_hint">ابحث في أغانيك المحلية لاستبدال الأغنية…</string>
+    <string name="player_local_empty">لا توجد أغانٍ محلية بعد. اختر ملفات صوتية أو امنح الإذن لاختيار الأغاني وتبديلها من هنا.</string>
+    <string name="player_queue_counter">%1$d من %2$d</string>
+    <string name="player_play_all">تشغيل الكل</string>
+    <string name="player_shuffle">خلط</string>
+    <string name="player_float_toggle">مشغل عائم</string>
+    <string name="cd_floating_player">مشغل عائم قابل للتحريك</string>
+    <string name="cd_close_floating">إغلاق المشغل العائم</string>
+    <string name="cd_expand_player">فتح المشغل الكامل</string>
+    <string name="player_add_playlist">قائمة</string>
+</resources>

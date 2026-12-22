@@ -1,0 +1,6 @@
+{
+  "name": "Spotyme",
+  "description": "Local Android music player powered by Media3 with background playback, equalizer, sleep timer, and Arabic/English RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
